@@ -1,7 +1,9 @@
 ```json
 {
     "display_information": {
-        "name": "random-notionify-slack"
+        "name": "random-notionify-slack",
+        "description": "Randomly selects a Notion article and notifies Slack at scheduled intervals.",
+        "background_color": "#000000"
     },
     "features": {
         "bot_user": {
